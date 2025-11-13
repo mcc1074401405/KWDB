@@ -221,5 +221,6 @@ kafka-migrate：kafka迁移模式
 例如：
 352MB的tpch数据库测试报告如下：
 ============================================================
-![260180101435b81a3885d489cd220603](C:\Users\MoonCC\xwechat_files\wxid_s2j2mjfz3p1c22_f2c4\temp\RWTemp\2025-11\260180101435b81a3885d489cd220603.png)
+<img width="1569" height="1095" alt="0c24d05afc02105848200c69e5574330" src="https://github.com/user-attachments/assets/ab8f7106-e3ab-42ac-bf96-ea37f1a9b5d5" />
+
 
