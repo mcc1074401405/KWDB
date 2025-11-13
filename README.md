@@ -213,10 +213,13 @@ kafka-migrate：kafka迁移模式
 
 
 使用效果
+
 本项目在机器Intel(R) Core(TM) i7-14650HX 上使用wsl2 ubuntu.20.04.1，7.61GB RAM，使用tpch数据集进行测试，分别测试了352MB和1.16G的SQL文件。
 352MB的tpch数据库有8张表，总共259万多条数据，从语法转换到全部迁移大概需要110s,insert语句插入速率为51908条/s；
 1.16G的tpch数据库有8张表，总共有866万多条数据，从语法转换到全部迁移大概需要340s，insert语句插入速率为59732条/s。
+
 数据集地址：https://github.com/gregrahn/tpch-kit
+
 在MYSQL中安装tpch数据库后，先使用mysqldump -u root -p --skip-add-locks --databases tpch > /tmp/sql/tpch.sql 命令导出SQL文件，再使用本项目进行迁移。
 例如：
 352MB的tpch数据库测试报告如下：
