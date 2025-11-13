@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kwdb-sql-migrator"
+version = "0.1.0"
+description = "MySQL to KWDB migration tool with SQLGlot-based parsing and transformation"
+authors = [{ name = "Team" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "sqlglot>=25.0.0",
+  "pydantic>=2.7.0",
+  "rich>=13.7.0",
+  "kafka-python>=2.0.2",
+  "psycopg2-binary>=2.9.0",
+  "lz4>=4.3.3",
+  "orjson>=3.9"
+]
+
+[project.scripts]
+kwdb-migrate = "sqlmigration.cli:main"
+
+
+[tool.setuptools.packages.find]
+include = ["sqlmigration*"]
+exclude = ["tests*", "sql", "Migration_Report*"]
